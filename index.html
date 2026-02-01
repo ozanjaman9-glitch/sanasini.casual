@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adidas Store - Sepatu & Jaket Second & Baru</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #007bff; /* Biru profesional */
+        color: white;
+      }
+      header {
+        background-color: #0056b3;
+        padding: 20px;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      nav h1 {
+        margin: 0;
+        flex-shrink: 0;
+      }
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        flex: 1;
+      }
+      nav ul li {
+        margin: 0 15px;
+      }
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+      }
+      nav ul li a:hover {
+        text-decoration: underline;
+      }
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+      .hamburger div {
+        width: 50px;
+        height: 3px;
+        background-color: white;
+        margin: 3px 0;
+      }
+      .hero {
+        padding: 100px 20px 50px;
+        text-align: center;
+      }
+      .products {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 20px;
+      }
+      .product {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+        padding: 20px;
+        margin: 10px;
+        width: 450px; /* Diubah lebih lebar (lebar ke samping) */
+        text-align: center;
+      }
+      .product img {
+        width: 100%;
+        height: 300px; /* Diubah lebih tinggi (panjang ke bawah) */
+        object-fit: cover;
+        border-radius: 10px;
+      }
+      .product button {
+        background-color: #28a745;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+      .product button:hover {
+        background-color: #218838;
+      }
+      .about,
+      .contact {
+        padding: 50px 20px;
+        text-align: center;
+      }
+      .contact {
+        background-color: #0056b3;
+      }
+      a {
+        color: #ffffff;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      @media (max-width: 768px) {
+        nav ul {
+          display: none;
+          flex-direction: column;
+          position: absolute;
+          top: 60px;
+          right: 0;
+          background-color: #0056b3;
+          width: 200px;
+          padding: 10px;
+        }
+        nav ul.show {
+          display: flex;
+        }
+        .hamburger {
+          display: flex;
+        }
+        .product {
+          width: 90%; /* Responsif di mobile */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>Sanasini.casual</h1>
+        <ul id="nav-menu">
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#products">Produk</a></li>
+          <li><a href="#about">Tentang Kami</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </nav>
+    </header>
+
+    <section id="hero" class="hero">
+      <h2>Selamat Datang di Toko Kami</h2>
+      <p>
+        Temukan koleksi sepatu Adidas second dan baru, serta jaket stylish untuk
+        gaya hidup Anda. Harga terjangkau, kualitas terjamin!
+      </p>
+    </section>
+
+    <section id="products" class="products">
+      <div class="product">
+        <img src="https://i.imgur.com/BbEqJ92.jpeg" />
+        <h3>adidas Dublin</h3>
+        <p>original New,sz 40,28cm Rp 2.500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img
+          src="https://i.imgur.com/fjvtiFA.jpeg"
+          alt="Adidas A Athen sz 44"
+        />
+        <h3>Adidas A Athen</h3>
+        <p>Original second, sz 44,28cm Rp 1.650.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/2YT0ptX.jpeg" alt="Adidas Bern" />
+        <h3>Adidas Bern</h3>
+        <p>original second,sz 38,28cm Rp 2.500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img
+          src="https://i.imgur.com/YzFR2Dr.jpeg"
+          alt="Adidas Gazelle Indoor"
+        />
+        <h3>Adidas Gazelle Indor</h3>
+        <p>original New,sz 43,28cm Rp 1.300.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/ii7ilOp.jpeg" alt="Adidas A Athen" />
+        <h3>Adidas Manchester MRN</h3>
+        <p>original second,sz 38,24cm Rp 2.500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/VCMA7Az.jpeg" alt="Adidasa jamaica" />
+        <h3>Adidas Jamaica</h3>
+        <p>original second,sz 42,28cm Rp 1.500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="https://i.imgur.com/TVf0FYM.jpeg" alt="Stone Island hoodie" />
+        <h3>Stone Island Hoodie</h3>
+        <p>original second,sz 14 Rp 2.6500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img
+          src="https://i.imgur.com/UWOTsiv.jpeg"
+          alt="Stone island Softshel Hooded"
+        />
+        <h3>Stone island Softshel Hooded</h3>
+        <p>original second,sz 14 Rp 2.650.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/WEleiD3.jpeg" alt="Stone Island" />
+        <h3>Stone Island</h3>
+        <p>original second,sz 16 Rp 1.6500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/D1BcYKu.jpeg" alt="cp Company" />
+        <h3>Cp Company</h3>
+        <p>original second,sz xl Rp 3.450.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img
+          src="https://i.imgur.com/VkeAXS5.jpeg"
+          alt="Stone Island Camouflag Anorka Smock Jacket"
+        />
+        <h3>Stone Island Camouflag Anorka Smock Jacket</h3>
+        <p>original second,sz 44,28cm Rp 3.000.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img
+          src="https://i.imgur.com/bCaa7mX.jpeg"
+          alt="Adidas Gilbraith Overshirt"
+        />
+        <h3>Adidas Gilbraith Overshirt</h3>
+        <p>original second,sz Xl Rp 1.6500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img
+          src="https://i.imgur.com/qBEHdn5.jpeg"
+          alt="Stone island Longsleeve"
+        />
+        <h3>Stone island Longsleeve</h3>
+        <p>original second,sz 14 Rp 960.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/UBfAhmR.jpeg" alt="Stone Island" />
+        <h3>Stone Island</h3>
+        <p>original second,sz 12 Rp 940.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/bu0pVcK.jpeg" alt="Stone Island" />
+        <h3>Stone Island</h3>
+        <p>original second,sz 12 Rp 1.6500.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/8M6347M.jpeg" alt="Stone Island" />
+        <h3>Stone Island</h3>
+        <p>original second,sz Xl Rp 990.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+
+      <div class="product">
+        <img src="https://i.imgur.com/WBGIxup.jpeg" alt="Scarf Aquascutum" />
+        <h3>Scarf Aquascutum</h3>
+        <p>original second,Rp 1.300.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/opUUNDB.jpeg" />
+        <h3>Scarf Aquascutum</h3>
+        <p>original Second,Rp 1.300.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/JPJtVZd.jpeg" />
+        <h3>Scarf Aquascutum</h3>
+        <p>original Second,Rp 1.400.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+      <div class="product">
+        <img src="https://i.imgur.com/AU3c3cM.jpeg" />
+        <h3>Scarf Aquascutum</h3>
+        <p>original Second,Rp 1.400.000.</p>
+        <button onclick="alert('Hubungi kami untuk pembelian!')">Buy</button>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>Tentang Kami</h2>
+      <p>
+        Sanasini.casual lahir dari budaya football casual, gaya khas penonton
+        bola luar negeri yang memilih tampil rapi, tenang, dan berkelas tanpa
+        perlu teriak identitas klub. Hitam, simpel, dan penuh karakter. Kami
+        menyediakan sepatu dan apparel casual pilihan, termasuk item preloved
+        berkualitas, yang terinspirasi dari terrace culture Eropa. Gaya ini
+        identik dengan jaket gelap, siluet bersih, dan sepatu klasik-bukan untuk
+        pamer, tapi untuk mereka yang paham. Produk yang kami jual ditujukan
+        untuk kamu yang suka nonton bola, nongkrong setelah pertandingan, atau
+        sekadar menjalani hari dengan penampilan santai tapi punya identitas
+        kuat. Setiap barang kami kurasi dengan detail: kondisi, kenyamanan, dan
+        estetika-karena gaya adalah soal sikap, bukan sekadar merek.
+        Sanasini.casual bukan tentang ikut tren. Ini tentang karakter, kultur,
+        dan cara kamu berdiri di tengah keramaian tanpa harus terlihat mencolok.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Hubungi Kami</h2>
+      <p>
+        WhatsApp: <a href="https://wa.me/628814513340">+62 812-3456-7890</a>
+      </p>
+      <p>
+        Instagram:
+        <a href="https://instagram.com/sanasini.casual">@Sanasini.casual</a>
+      </p>
+    </section>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("nav-menu");
+        menu.classList.toggle("show");
+      }
+    </script>
+  </body>
+</html>
